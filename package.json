@@ -1,0 +1,9 @@
+{
+  "name": "room-booking",
+  "version": "1.0.0",
+  "description": "Университет аудиторияларын брондау жүйесі",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
